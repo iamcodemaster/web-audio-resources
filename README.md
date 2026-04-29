@@ -92,3 +92,5 @@ This is a list of curated resources related to the [Web audio API](http://webaud
 <a name="disclosure">*</a>: Full disclosure: I am the author of these items.
 
 The images used in the header of this file were created by Dale Humphries and Yorlmar Campos from the Noun Project.
+
+* [Remove audio from video](https://remove-audio.com) - Free, browser-based audio remover. Local processing via WebAssembly. No signup, no watermarks. Batch up to 20 clips.
